@@ -1,0 +1,1058 @@
+[
+ {
+  "id": "320532",
+  "tipo": "Chácara",
+  "titulo": "Chácara de 1.000 m²",
+  "bairro": "Chácaras",
+  "cidade": "Paiçandu",
+  "preco": 110000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 1000,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/320532/0207479001761157398.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/320532"
+ },
+ {
+  "id": "311551",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 400 m²",
+  "bairro": "Jardim Colombo (São Domingos)",
+  "cidade": "Maringá",
+  "preco": 139000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 400,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/311551/0866841001755862415.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/311551"
+ },
+ {
+  "id": "153430",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 380 m²",
+  "bairro": "Jardim Iguatemi",
+  "cidade": "Maringá",
+  "preco": 150000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 380,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/153430/0246884001696428568.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/153430"
+ },
+ {
+  "id": "342441",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 162 m²",
+  "bairro": "Conj. Residencial Cidade Alta",
+  "cidade": "Maringá",
+  "preco": 150000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 162,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/342441/0074993001772708644.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/342441"
+ },
+ {
+  "id": "322102",
+  "tipo": "Casa",
+  "titulo": "Casa com 2 quartos",
+  "bairro": "Jardim Universo",
+  "cidade": "Maringá",
+  "preco": 160000,
+  "quartos": 2,
+  "banheiros": 1,
+  "area": 59,
+  "vagas": 1,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/322102/0568100001761921878.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/322102"
+ },
+ {
+  "id": "319344",
+  "tipo": "Casa",
+  "titulo": "Casa com 2 quartos",
+  "bairro": "Conj. Hab. Albino Meneguetti",
+  "cidade": "Maringá",
+  "preco": 165000,
+  "quartos": 2,
+  "banheiros": 1,
+  "area": 50,
+  "vagas": 2,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/319344/0991304001760625935.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/319344"
+ },
+ {
+  "id": "303426",
+  "tipo": "Casa",
+  "titulo": "Casa com 2 quartos",
+  "bairro": "Jardim Itália",
+  "cidade": "Marialva",
+  "preco": 190000,
+  "quartos": 2,
+  "banheiros": 1,
+  "area": 53,
+  "vagas": 1,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/303426/0392764001752097258.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/303426"
+ },
+ {
+  "id": "312619",
+  "tipo": "Apartamento",
+  "titulo": "Apartamento com 1 quarto",
+  "bairro": "Zona 07",
+  "cidade": "Maringá",
+  "preco": 199000,
+  "quartos": 1,
+  "banheiros": 1,
+  "area": null,
+  "vagas": 1,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/312619/0143501001756927425.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/312619"
+ },
+ {
+  "id": "330893",
+  "tipo": "Apartamento",
+  "titulo": "Apartamento com 2 quartos",
+  "bairro": "Loteamento Madrid",
+  "cidade": "Maringá",
+  "preco": 205000,
+  "quartos": 2,
+  "banheiros": 1,
+  "area": 46,
+  "vagas": 1,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/330893/0680327001767789191.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/330893"
+ },
+ {
+  "id": "349760",
+  "tipo": "Casa",
+  "titulo": "Casa com 2 quartos",
+  "bairro": "Conj. Habitacional Requião",
+  "cidade": "Maringá",
+  "preco": 219000,
+  "quartos": 2,
+  "banheiros": 1,
+  "area": 50,
+  "vagas": 2,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/349760/0582162001783003550.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/349760"
+ },
+ {
+  "id": "344313",
+  "tipo": "Casa",
+  "titulo": "Casa com 2 quartos",
+  "bairro": "Conj. Habitacional Requião",
+  "cidade": "Maringá",
+  "preco": 220000,
+  "quartos": 2,
+  "banheiros": 1,
+  "area": 49,
+  "vagas": 2,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/344313/0866487001773925469.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/344313"
+ },
+ {
+  "id": "315745",
+  "tipo": "Casa",
+  "titulo": "Casa com 2 quartos",
+  "bairro": "Jardim Esplanada",
+  "cidade": "Sarandi",
+  "preco": 220000,
+  "quartos": 2,
+  "banheiros": 1,
+  "area": 60,
+  "vagas": 1,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/315745/0885566001758980703.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/315745"
+ },
+ {
+  "id": "278904",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 300 m²",
+  "bairro": "Parque das Grevíleas 3ª Parte",
+  "cidade": "Maringá",
+  "preco": 250000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 300,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/278904/0085376001734430316.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/278904"
+ },
+ {
+  "id": "354863",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 300 m²",
+  "bairro": "Conj. João de Barro Itaparica",
+  "cidade": "Maringá",
+  "preco": 250000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 300,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/354863/0517656001795089092.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/354863"
+ },
+ {
+  "id": "352810",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 400 m²",
+  "bairro": "Jardim Oriental",
+  "cidade": "Maringá",
+  "preco": 270000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 400,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/352810/0621477001789755568.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/352810"
+ },
+ {
+  "id": "322097",
+  "tipo": "Casa",
+  "titulo": "Casa com 2 quartos",
+  "bairro": "Jardim Universo",
+  "cidade": "Maringá",
+  "preco": 280000,
+  "quartos": 2,
+  "banheiros": 1,
+  "area": 60,
+  "vagas": 3,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/322097/0454879001761920985.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/322097"
+ },
+ {
+  "id": "346734",
+  "tipo": "Casa",
+  "titulo": "Casa com 3 quartos",
+  "bairro": "Jardim Tropical",
+  "cidade": "Maringá",
+  "preco": 295000,
+  "quartos": 3,
+  "banheiros": 1,
+  "area": 83,
+  "vagas": 4,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/346734/0715538001776180844.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/346734"
+ },
+ {
+  "id": "278910",
+  "tipo": "Casa",
+  "titulo": "Casa com 4 quartos",
+  "bairro": "Jardim Mandacaru",
+  "cidade": "Maringá",
+  "preco": 310000,
+  "quartos": 4,
+  "banheiros": 2,
+  "area": 110,
+  "vagas": 4,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/278910/0672376001734433611.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/278910"
+ },
+ {
+  "id": "322615",
+  "tipo": "Casa",
+  "titulo": "Casa com 2 quartos",
+  "bairro": "Parque Hortência",
+  "cidade": "Maringá",
+  "preco": 310000,
+  "quartos": 2,
+  "banheiros": 1,
+  "area": 75,
+  "vagas": 2,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/322615/0856318001762276314.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/322615"
+ },
+ {
+  "id": "328873",
+  "tipo": "Casa",
+  "titulo": "Casa com 2 quartos",
+  "bairro": "Loteamento Batel",
+  "cidade": "Maringá",
+  "preco": 310000,
+  "quartos": 2,
+  "banheiros": 1,
+  "area": 53,
+  "vagas": 2,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/328873/0894535001765887748.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/328873"
+ },
+ {
+  "id": "305622",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 400 m²",
+  "bairro": "Jardim Inglaterra",
+  "cidade": "Maringá",
+  "preco": 320000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 400,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/305622/0919640001753182780.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/305622"
+ },
+ {
+  "id": "125991",
+  "tipo": "Apartamento",
+  "titulo": "Apartamento com 3 quartos",
+  "bairro": "Jardim Novo Horizonte",
+  "cidade": "Maringá",
+  "preco": 320000,
+  "quartos": 3,
+  "banheiros": 1,
+  "area": 76,
+  "vagas": 1,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/125991/0428127001710504654.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/125991"
+ },
+ {
+  "id": "322837",
+  "tipo": "Casa",
+  "titulo": "Casa com 3 quartos",
+  "bairro": "Jardim Paulista III",
+  "cidade": "Maringá",
+  "preco": 330000,
+  "quartos": 3,
+  "banheiros": 2,
+  "area": 98,
+  "vagas": 2,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/322837/0573067001762357025.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/322837"
+ },
+ {
+  "id": "301605",
+  "tipo": "Apartamento",
+  "titulo": "Apartamento com 3 quartos",
+  "bairro": "Jardim Novo Horizonte",
+  "cidade": "Maringá",
+  "preco": 330000,
+  "quartos": 3,
+  "banheiros": 2,
+  "area": 85,
+  "vagas": 1,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/301605/0482928001750252756.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/301605"
+ },
+ {
+  "id": "174929",
+  "tipo": "Casa",
+  "titulo": "Casa com 3 quartos",
+  "bairro": "Jardim Grajaú",
+  "cidade": "Maringá",
+  "preco": 350000,
+  "quartos": 3,
+  "banheiros": 2,
+  "area": 98,
+  "vagas": 3,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/174929/0855914001708518282.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/174929"
+ },
+ {
+  "id": "286312",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 487 m²",
+  "bairro": "Vila Morangueira",
+  "cidade": "Maringá",
+  "preco": 350000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 487,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/286312/0835411001739793534.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/286312"
+ },
+ {
+  "id": "32269",
+  "tipo": "Terreno",
+  "titulo": "Terreno",
+  "bairro": "Jardim Pinheiros II",
+  "cidade": "Maringá",
+  "preco": 360000,
+  "quartos": null,
+  "banheiros": null,
+  "area": null,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/32269/0558287001736629116.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/32269"
+ },
+ {
+  "id": "229679",
+  "tipo": "Casa",
+  "titulo": "Casa com 3 quartos",
+  "bairro": "Jardim Tupinambá",
+  "cidade": "Maringá",
+  "preco": 360000,
+  "quartos": 3,
+  "banheiros": 2,
+  "area": 110,
+  "vagas": 2,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/229679/0578577001708518114.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/229679"
+ },
+ {
+  "id": "347267",
+  "tipo": "Casa",
+  "titulo": "Casa no Ecovalley",
+  "bairro": "Ecovalley Ecologic City",
+  "cidade": "Sarandi",
+  "preco": 360000,
+  "quartos": 2,
+  "banheiros": 1,
+  "area": 69,
+  "vagas": 2,
+  "tag": "Aceita financiamento",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/347267/0374567001777731462.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/347267"
+ },
+ {
+  "id": "355129",
+  "tipo": "Casa",
+  "titulo": "Casa com 3 quartos",
+  "bairro": "Parque Residencial Quebec",
+  "cidade": "Maringá",
+  "preco": 360000,
+  "quartos": 3,
+  "banheiros": 3,
+  "area": 115,
+  "vagas": 3,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/355129/0943440001795697279.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/355129"
+ },
+ {
+  "id": "330895",
+  "tipo": "Casa",
+  "titulo": "Casa com 3 quartos",
+  "bairro": "Loteamento Madrid",
+  "cidade": "Maringá",
+  "preco": 370000,
+  "quartos": 3,
+  "banheiros": 1,
+  "area": 59,
+  "vagas": 2,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/330895/0634244001767789737.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/330895"
+ },
+ {
+  "id": "355180",
+  "tipo": "Apartamento",
+  "titulo": "Apartamento com 3 quartos",
+  "bairro": "Cidade Universitária",
+  "cidade": "Maringá",
+  "preco": 380000,
+  "quartos": 3,
+  "banheiros": 1,
+  "area": 79,
+  "vagas": 1,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/355180/0064125001795724768.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/355180"
+ },
+ {
+  "id": "355181",
+  "tipo": "Apartamento",
+  "titulo": "Apartamento com 3 quartos",
+  "bairro": "Cidade Universitária",
+  "cidade": "Maringá",
+  "preco": 380000,
+  "quartos": 3,
+  "banheiros": 1,
+  "area": 79,
+  "vagas": 1,
+  "tag": "",
+  "fotos": [],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/355181"
+ },
+ {
+  "id": "342443",
+  "tipo": "Casa",
+  "titulo": "Casa com 2 quartos",
+  "bairro": "Conj. Residencial Cidade Alta",
+  "cidade": "Maringá",
+  "preco": 390000,
+  "quartos": 2,
+  "banheiros": 3,
+  "area": 90,
+  "vagas": 2,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/342443/0410377001772709613.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/342443"
+ },
+ {
+  "id": "344310",
+  "tipo": "Casa",
+  "titulo": "Casa com 3 quartos",
+  "bairro": "Conj. Residencial Cidade Alta",
+  "cidade": "Maringá",
+  "preco": 420000,
+  "quartos": 3,
+  "banheiros": 3,
+  "area": null,
+  "vagas": 3,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/344310/0103205001773866473.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/344310"
+ },
+ {
+  "id": "286321",
+  "tipo": "Casa",
+  "titulo": "Casa com 5 quartos",
+  "bairro": "Vila Morangueira",
+  "cidade": "Maringá",
+  "preco": 440000,
+  "quartos": 5,
+  "banheiros": 2,
+  "area": 180,
+  "vagas": 5,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/286321/0807574001739793820.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/286321"
+ },
+ {
+  "id": "348832",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 445 m²",
+  "bairro": "Jardim Ouro Verde IV",
+  "cidade": "Sarandi",
+  "preco": 450000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 445,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/348832/0885258001780544972.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/348832"
+ },
+ {
+  "id": "352493",
+  "tipo": "Casa",
+  "titulo": "4 moradias no mesmo terreno",
+  "bairro": "Jardim Mercúrio",
+  "cidade": "Sarandi",
+  "preco": 450000,
+  "quartos": 5,
+  "banheiros": 4,
+  "area": 270,
+  "vagas": 10,
+  "tag": "Renda de aluguel",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/352493/0320267001788977516.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/352493"
+ },
+ {
+  "id": "323254",
+  "tipo": "Casa",
+  "titulo": "Casa com 3 quartos",
+  "bairro": "Jardim Alvorada",
+  "cidade": "Maringá",
+  "preco": 490000,
+  "quartos": 3,
+  "banheiros": 3,
+  "area": 194,
+  "vagas": 4,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/323254/0347104001762781477.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/323254"
+ },
+ {
+  "id": "355128",
+  "tipo": "Chácara",
+  "titulo": "Chácara de 5.000 m²",
+  "bairro": "Área rural",
+  "cidade": "Flórida",
+  "preco": 498000,
+  "quartos": 4,
+  "banheiros": 3,
+  "area": 5000,
+  "vagas": 7,
+  "tag": "",
+  "fotos": [],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/355128"
+ },
+ {
+  "id": "355127",
+  "tipo": "Chácara",
+  "titulo": "Chácara de 5.000 m²",
+  "bairro": "Área rural",
+  "cidade": "Flórida",
+  "preco": 498000,
+  "quartos": 4,
+  "banheiros": 3,
+  "area": 5000,
+  "vagas": 7,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/355127/0476630001795696841.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/355127"
+ },
+ {
+  "id": "220650",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 620 m²",
+  "bairro": "Vila Morangueira",
+  "cidade": "Maringá",
+  "preco": 510000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 620,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/220650/0126875001701806473.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/220650"
+ },
+ {
+  "id": "302198",
+  "tipo": "Casa",
+  "titulo": "Casa com 3 quartos",
+  "bairro": "Jardim Paris",
+  "cidade": "Maringá",
+  "preco": 520000,
+  "quartos": 3,
+  "banheiros": 2,
+  "area": 106,
+  "vagas": 1,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/302198/0721087001750860989.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/302198"
+ },
+ {
+  "id": "355126",
+  "tipo": "Casa",
+  "titulo": "Casa com 2 quartos",
+  "bairro": "Conj. Residencial Cidade Alta",
+  "cidade": "Maringá",
+  "preco": 520000,
+  "quartos": 2,
+  "banheiros": 2,
+  "area": 110,
+  "vagas": 5,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/355126/0535051001795695837.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/355126"
+ },
+ {
+  "id": "298306",
+  "tipo": "Sobrado",
+  "titulo": "Sobrado com 2 quartos",
+  "bairro": "Parque Residencial Quebec",
+  "cidade": "Maringá",
+  "preco": 550000,
+  "quartos": 2,
+  "banheiros": 2,
+  "area": 118,
+  "vagas": 4,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/298306/0588154001747918151.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/298306"
+ },
+ {
+  "id": "351012",
+  "tipo": "Chácara",
+  "titulo": "Chácara em condomínio",
+  "bairro": "Cond. Ivaí II",
+  "cidade": "Ivatuba",
+  "preco": 580000,
+  "quartos": 3,
+  "banheiros": 1,
+  "area": null,
+  "vagas": 7,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/351012/0425276001785931740.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/351012"
+ },
+ {
+  "id": "50687",
+  "tipo": "Sobrado",
+  "titulo": "Sobrado com 4 quartos",
+  "bairro": "Jardim Imperial",
+  "cidade": "Maringá",
+  "preco": 650000,
+  "quartos": 4,
+  "banheiros": 3,
+  "area": 190,
+  "vagas": 8,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/50687/0844927001627082511.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/50687"
+ },
+ {
+  "id": "349704",
+  "tipo": "Sobrado",
+  "titulo": "Sobrado com piscina",
+  "bairro": "Jardim Inglaterra",
+  "cidade": "Maringá",
+  "preco": 650000,
+  "quartos": 4,
+  "banheiros": 3,
+  "area": 180,
+  "vagas": 3,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/349704/0313636001782842307.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/349704"
+ },
+ {
+  "id": "354618",
+  "tipo": "Casa",
+  "titulo": "Casa mobiliada com área gourmet",
+  "bairro": "Parque das Bandeiras",
+  "cidade": "Maringá",
+  "preco": 700000,
+  "quartos": 4,
+  "banheiros": 3,
+  "area": 129,
+  "vagas": 2,
+  "tag": "Aceita proposta",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/354618/0168305001793975042.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/354618"
+ },
+ {
+  "id": "298737",
+  "tipo": "Casa",
+  "titulo": "Casa com 3 quartos",
+  "bairro": "Recanto dos Magnatas",
+  "cidade": "Maringá",
+  "preco": 1000000,
+  "quartos": 3,
+  "banheiros": 3,
+  "area": 150,
+  "vagas": 2,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/298737/0037128001748435598.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/298737"
+ },
+ {
+  "id": "320572",
+  "tipo": "Casa",
+  "titulo": "Casa com 4 quartos",
+  "bairro": "Zona 02",
+  "cidade": "Maringá",
+  "preco": 1100000,
+  "quartos": 4,
+  "banheiros": 4,
+  "area": 155,
+  "vagas": 2,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/320572/0923909001788904156.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/320572"
+ },
+ {
+  "id": "133475",
+  "tipo": "Sobrado",
+  "titulo": "Sobrado com 5 quartos",
+  "bairro": "Parque das Grevíleas",
+  "cidade": "Maringá",
+  "preco": 1100000,
+  "quartos": 5,
+  "banheiros": 3,
+  "area": 260,
+  "vagas": 5,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/133475/0693424001675953140.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/133475"
+ },
+ {
+  "id": "349762",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 575 m²",
+  "bairro": "Zona 08",
+  "cidade": "Maringá",
+  "preco": 1300000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 575,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/349762/0657025001783004987.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/349762"
+ },
+ {
+  "id": "267238",
+  "tipo": "Sobrado",
+  "titulo": "Sobrado com 3 quartos",
+  "bairro": "Zona 02",
+  "cidade": "Maringá",
+  "preco": 1450000,
+  "quartos": 3,
+  "banheiros": 3,
+  "area": 220,
+  "vagas": 7,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/267238/0149195001726149324.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/267238"
+ },
+ {
+  "id": "350516",
+  "tipo": "Apartamento",
+  "titulo": "Contemporaneum Prime · 3 suítes",
+  "bairro": "Zona 07",
+  "cidade": "Maringá",
+  "preco": 1980000,
+  "quartos": 3,
+  "banheiros": 5,
+  "area": 140,
+  "vagas": 3,
+  "tag": "Alto padrão",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/350516/0688349001784724344.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/350516"
+ },
+ {
+  "id": "355173",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 3.000 m²",
+  "bairro": "Parque Industrial Bandeirantes",
+  "cidade": "Maringá",
+  "preco": 2500000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 3000,
+  "vagas": null,
+  "tag": "",
+  "fotos": [],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/355173"
+ },
+ {
+  "id": "355172",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 3.000 m²",
+  "bairro": "Parque Industrial Bandeirantes",
+  "cidade": "Maringá",
+  "preco": 2500000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 3000,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/355172/0413668001795713293.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/355172"
+ },
+ {
+  "id": "350514",
+  "tipo": "Terreno",
+  "titulo": "Terreno de 1.932 m²",
+  "bairro": "Vila Morangueira",
+  "cidade": "Maringá",
+  "preco": 2550000,
+  "quartos": null,
+  "banheiros": null,
+  "area": 1932,
+  "vagas": null,
+  "tag": "Grande área",
+  "fotos": [
+   "https://cdn.imoblist.com/v2/accounts/90/realestates/350514/0865235001784723544.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/350514"
+ },
+ {
+  "id": "243214",
+  "tipo": "Chácara",
+  "titulo": "Chácara de 20.000 m²",
+  "bairro": "Floriano",
+  "cidade": "Maringá",
+  "preco": 4200000,
+  "quartos": 14,
+  "banheiros": 14,
+  "area": 20000,
+  "vagas": null,
+  "tag": "",
+  "fotos": [
+   "https://cdn2.imoblist.com/networks/90/properties/243214/0969955001712585000.jpg"
+  ],
+  "descricao": "",
+  "link": "https://renatocastromga.com.br/imovel/243214"
+ }
+]
