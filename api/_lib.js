@@ -34,26 +34,41 @@ async function seed() {
   return JSON.parse(txt);
 }
 
-export async function readList() {
-  if (!process.env.BLOB_READ_WRITE_TOKEN) return seed();
+// Cada gravação vai para um arquivo novo (data/v/<versão>.json), que nunca está em cache.
+// O arquivo fixo data/imoveis.json guarda a versão atual no Content-Type (lido via head(), sempre fresco).
+async function current() {
   try {
     const h = await head(DATA);
-    const r = await fetch(h.url + '?t=' + Date.now(), { cache: 'no-store' });
-    if (!r.ok) throw new Error('fetch ' + r.status);
-    return await r.json();
+    const m = /version=([\w-]+)/.exec(h.contentType || '');
+    return { url: h.url, origin: new URL(h.url).origin, version: m ? m[1] : null };
   } catch (e) {
-    const m = String((e && e.name) || '') + ' ' + String((e && e.message) || e);
-    if (/notfound|not found|does not exist/i.test(m)) return seed();
+    const msg = String((e && e.name) || '') + ' ' + String((e && e.message) || e);
+    if (/notfound|not found|does not exist/i.test(msg)) return null;
     throw e;
   }
 }
 
+export async function readList() {
+  if (!process.env.BLOB_READ_WRITE_TOKEN) return seed();
+  const c = await current();
+  if (!c) return seed();
+  const url = c.version ? `${c.origin}/data/v/${c.version}.json` : c.url;
+  const r = await fetch(url, { cache: 'no-store' });
+  if (!r.ok) throw new Error('Falha ao ler os imóveis (' + r.status + ')');
+  return await r.json();
+}
+
 export async function writeList(list) {
   if (!process.env.BLOB_READ_WRITE_TOKEN) throw new Error('Armazenamento (Vercel Blob) não conectado ao projeto.');
-  await put(DATA, JSON.stringify(list), {
+  const prev = await current();
+  const version = Date.now() + '-' + Math.random().toString(36).slice(2, 8);
+  const body = JSON.stringify(list);
+  await put(`data/v/${version}.json`, body, { access: 'public', addRandomSuffix: false, contentType: 'application/json' });
+  await put(DATA, body, {
     access: 'public', addRandomSuffix: false, allowOverwrite: true,
-    contentType: 'application/json', cacheControlMaxAge: 60,
+    contentType: 'application/json; version=' + version, cacheControlMaxAge: 60,
   });
+  if (prev && prev.version) { try { await del(`${prev.origin}/data/v/${prev.version}.json`); } catch {} }
 }
 
 export async function savePhoto(base64, type) {
