@@ -42,7 +42,8 @@ export async function readList() {
     if (!r.ok) throw new Error('fetch ' + r.status);
     return await r.json();
   } catch (e) {
-    if (String(e && e.name).includes('NotFound') || String(e).includes('not found')) return seed();
+    const m = String((e && e.name) || '') + ' ' + String((e && e.message) || e);
+    if (/notfound|not found|does not exist/i.test(m)) return seed();
     throw e;
   }
 }
