@@ -18,6 +18,7 @@
   --r:20px; --shadow:0 1px 2px rgba(16,16,20,.04),0 8px 24px rgba(16,16,20,.06);
 }
 *{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
@@ -111,7 +112,29 @@ input:focus,select:focus,textarea:focus{border-color:var(--red);background:#fff}
 .c-wa{background:var(--ink);color:#fff}
 .c-wa:hover{background:#000}
 .more{text-align:center;margin-top:26px}
-.btn-dark{background:var(--ink);color:#fff}
+ .btn-dark{background:var(--ink);color:#fff}
+.btn-ghost-dark{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.ph{display:block;width:100%;border:0;padding:0;cursor:pointer;text-align:left;font:inherit}
+.c-see{border:0;cursor:pointer;font-family:inherit}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0}
+dialog#dlg{border:0;padding:0;border-radius:24px;width:min(920px,calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto;background:#fff;color:var(--ink)}
+dialog#dlg::backdrop{background:rgba(10,10,12,.6);backdrop-filter:blur(4px)}
+.dlg-grid{display:grid;grid-template-columns:1.2fr 1fr}
+.dlg-media{position:relative;background:linear-gradient(135deg,#2a2a30,#121214);min-height:320px;display:grid;place-items:center}
+#dlg-img{position:absolute;inset:0;display:grid;place-items:center}
+#dlg-img>img{width:100%;height:100%;object-fit:cover}
+#dlg-img .wm img{width:140px}
+.dlg-nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);cursor:pointer;display:grid;place-items:center;z-index:2}
+#dlg-prev{left:12px}#dlg-next{right:12px}
+#dlg-prev svg{transform:rotate(180deg)}
+#dlg-cnt{position:absolute;bottom:12px;left:12px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;padding:4px 10px;border-radius:99px;z-index:2}
+#dlg-cnt:empty{display:none}
+.dlg-body{padding:26px;display:flex;flex-direction:column;gap:10px}
+.dlg-body h3{font-size:22px;line-height:1.2}
+.dlg-price{font-family:Sora,Inter,sans-serif;font-weight:700;font-size:26px;color:var(--red)}
+.desc{color:#3a3a42;font-size:14.5px;white-space:normal}
+#dlg-x{position:absolute;right:12px;top:12px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:22px;cursor:pointer;z-index:3}
+@media (max-width:760px){.dlg-grid{grid-template-columns:1fr}.dlg-media{min-height:260px;aspect-ratio:4/3}}
 
 /* ABOUT */
 .about{display:grid;grid-template-columns:1.1fr 1fr;gap:18px}
@@ -189,8 +212,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <a class="btn btn-ghost" href="#imoveis">Ver imóveis</a>
     </div>
     <div class="stats">
-      <div><b id="st-total">16</b>imóveis à venda</div>
-      <div><b>3</b>cidades</div>
+      <div><b id="st-total">—</b>imóveis à venda</div>
+      <div><b id="st-cid">—</b>cidades</div>
       <div><b>1:1</b>atendimento</div>
     </div>
   </div>
@@ -230,11 +253,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section id="imoveis">
   <div class="wrap">
     <div class="sh">
-      <div><span class="eyebrow">Seleção</span><h2>Imóveis à venda</h2><p>Casas, apartamentos, terrenos e chácaras em Maringá, Sarandi e Ivatuba.</p></div>
+      <div><span class="eyebrow">Seleção</span><h2>Imóveis à venda</h2><p>Casas, apartamentos, terrenos e chácaras em Maringá e região.</p></div>
       <div class="chips" id="chips"></div>
     </div>
     <div class="grid" id="grid"></div>
-    <div class="more"><a class="btn btn-dark" href="https://renatocastromga.com.br/imoveis/?for=sale" target="_blank" rel="noopener"><svg class="i"><use href="#search"/></svg>Ver busca completa no site</a></div>
+    <div class="more"><button class="btn btn-ghost-dark" id="more-btn" hidden></button></div>
+    <div class="more" style="margin-top:12px"><a class="btn btn-dark" href="https://renatocastromga.com.br/imoveis/?for=sale" target="_blank" rel="noopener"><svg class="i"><use href="#search"/></svg>Ver busca completa no site</a></div>
   </div>
 </section>
 
@@ -275,65 +299,101 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </footer>
 
+<dialog id="dlg" aria-label="Detalhes do imóvel">
+  <button id="dlg-x" aria-label="Fechar">×</button>
+  <div class="dlg-grid">
+    <div class="dlg-media"><div id="dlg-img"></div>
+      <button class="dlg-nav" id="dlg-prev" aria-label="Foto anterior"><svg class="i"><use href="#arr"/></svg></button>
+      <button class="dlg-nav" id="dlg-next" aria-label="Próxima foto"><svg class="i"><use href="#arr"/></svg></button>
+      <span id="dlg-cnt"></span></div>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+
 <a class="fab" data-wa="Olá, Renato! Vim pelo seu Instagram e gostaria de atendimento." href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
 
 <script>
 const WA='5544999824762';
 const waUrl=m=>'https://wa.me/'+WA+'?text='+encodeURIComponent(m);
 const LOGO=document.querySelector('.logo-tile img').src;
-const IMG='https://cdn.imoblist.com/v2/accounts/90/realestates/';
-const SITE='https://renatocastromga.com.br/imovel/';
-const P=[
- {id:354618,t:'Casa',title:'Casa mobiliada com área gourmet',bairro:'Parque das Bandeiras',cid:'Maringá',p:700000,q:4,b:3,a:129,v:2,img:'0168305001793975042.jpg',tag:'Aceita proposta'},
- {id:350516,t:'Apartamento',title:'Contemporaneum Prime · 3 suítes',bairro:'Zona 07',cid:'Maringá',p:1980000,q:3,b:5,a:140,v:3,img:'0688349001784724344.jpg',tag:'Alto padrão'},
- {id:349704,t:'Sobrado',title:'Sobrado com piscina',bairro:'Jardim Inglaterra',cid:'Maringá',p:650000,q:4,b:3,a:180,v:3,img:'0313636001782842307.jpg'},
- {id:352493,t:'Casa',title:'4 moradias no mesmo terreno',bairro:'Jardim Mercúrio',cid:'Sarandi',p:450000,q:5,b:4,a:270,v:10,img:'0320267001788977516.jpg',tag:'Renda de aluguel'},
- {id:351012,t:'Chácara',title:'Chácara em condomínio',bairro:'Cond. Ivaí II',cid:'Ivatuba',p:580000,q:3,b:1,v:7,img:'0425276001785931740.jpg'},
- {id:344310,t:'Casa',title:'Casa com 3 quartos',bairro:'Cidade Alta',cid:'Maringá',p:450000,q:3,b:3,a:179,v:3,img:'0103205001773866473.jpg'},
- {id:342443,t:'Casa',title:'Casa com 2 quartos',bairro:'Cidade Alta',cid:'Maringá',p:390000,q:2,b:3,a:90,v:2,img:'0410377001772709613.jpg'},
- {id:347267,t:'Casa',title:'Casa no Ecovalley',bairro:'Ecovalley Ecologic City',cid:'Sarandi',p:360000,q:2,b:1,a:69,v:2,img:'0374567001777731462.jpg',tag:'Aceita financiamento'},
- {id:346734,t:'Casa',title:'Casa com 3 quartos',bairro:'Jardim Tropical',cid:'Maringá',p:295000,q:3,b:1,a:83,v:4,img:'0715538001776180844.jpg'},
- {id:349760,t:'Casa',title:'Casa com 2 quartos',bairro:'Conj. Requião',cid:'Maringá',p:230000,q:2,b:1,a:50,v:2,img:'0582162001783003550.jpg'},
- {id:344313,t:'Casa',title:'Casa com 2 quartos',bairro:'Conj. Requião',cid:'Maringá',p:220000,q:2,b:1,a:49,v:2,img:'0866487001773925469.jpg'},
- {id:350514,t:'Terreno',title:'Terreno de 1.932 m²',bairro:'Vila Morangueira',cid:'Maringá',p:2550000,a:1932,img:'0865235001784723544.jpg',tag:'Grande área'},
- {id:349762,t:'Terreno',title:'Terreno de 575 m²',bairro:'Zona 08',cid:'Maringá',p:1300000,a:575,img:'0657025001783004987.jpg'},
- {id:348832,t:'Terreno',title:'Terreno de 445 m²',bairro:'Jardim Ouro Verde IV',cid:'Sarandi',p:450000,a:445,img:'0885258001780544972.jpg'},
- {id:352810,t:'Terreno',title:'Terreno de 400 m²',bairro:'Jardim Oriental',cid:'Maringá',p:270000,a:400,img:'0621477001789755568.jpg'},
- {id:354863,t:'Terreno',title:'Terreno de 300 m²',bairro:'João de Barro Itaparica',cid:'Maringá',p:250000,a:300,img:'0517656001795089092.jpg'}
-];
-const fmt=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+let P=[];
+const PAGE=12;let shown=PAGE;
+const fmt=v=>Number(v||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ic=n=>`<svg class="i"><use href="#${n}"/></svg>`;
-const groups={'Todos':()=>true,'Casas':x=>x.t==='Casa'||x.t==='Sobrado','Apartamentos':x=>x.t==='Apartamento','Terrenos':x=>x.t==='Terreno','Chácaras':x=>x.t==='Chácara'};
+const groups={'Todos':()=>true,'Casas':x=>x.tipo==='Casa'||x.tipo==='Sobrado','Apartamentos':x=>x.tipo==='Apartamento','Terrenos':x=>x.tipo==='Terreno','Chácaras':x=>x.tipo==='Chácara','Comercial':x=>x.tipo==='Comercial'};
 let cur='Todos';
+function specs(x){const sp=[];
+  if(x.quartos)sp.push(`<span>${ic('bed')}${x.quartos} quarto${x.quartos>1?'s':''}</span>`);
+  if(x.banheiros)sp.push(`<span>${ic('bath')}${x.banheiros} banh.</span>`);
+  if(x.area)sp.push(`<span>${ic('area')}${Number(x.area).toLocaleString('pt-BR')} m²</span>`);
+  if(x.vagas)sp.push(`<span>${ic('car')}${x.vagas} vaga${x.vagas>1?'s':''}</span>`);
+  return sp.join('');}
+const msgOf=x=>`Olá, Renato! Tenho interesse no imóvel: ${x.titulo} – ${x.bairro}, ${x.cidade} (${fmt(x.preco)}). Cód. ${x.id}`;
 function card(x){
-  const sp=[];
-  if(x.q)sp.push(`<span>${ic('bed')}${x.q} quarto${x.q>1?'s':''}</span>`);
-  if(x.b)sp.push(`<span>${ic('bath')}${x.b} banh.</span>`);
-  if(x.a)sp.push(`<span>${ic('area')}${x.a.toLocaleString('pt-BR')} m²</span>`);
-  if(x.v)sp.push(`<span>${ic('car')}${x.v} vaga${x.v>1?'s':''}</span>`);
-  const msg=`Olá, Renato! Tenho interesse no imóvel: ${x.title} – ${x.bairro}, ${x.cid} (${fmt(x.p)}). Cód. ${x.id}`;
+  const f=(x.fotos||[])[0];
   return `<article class="card">
-    <a class="ph" href="${SITE+x.id}" target="_blank" rel="noopener">
-      <span class="wm"><img src="${LOGO}" alt=""></span><img src="img/${x.id}.jpg" data-cdn="${IMG+x.id+'/'+x.img}" onerror="if(this.dataset.cdn){this.src=this.dataset.cdn;this.dataset.cdn=''}else{this.remove()}" alt="${x.t} em ${x.bairro}, ${x.cid}" loading="lazy" decoding="async">
-      <span class="tag">${x.t}</span>${x.tag?`<span class="tag tag2">${x.tag}</span>`:''}
-      <span class="price">${fmt(x.p)}</span>
-    </a>
+    <button class="ph" data-open="${esc(x.id)}" aria-label="Ver detalhes de ${esc(x.titulo)}">
+      <span class="wm"><img src="${LOGO}" alt=""></span>${f?`<img src="${esc(f)}" onerror="this.remove()" alt="${esc(x.tipo)} em ${esc(x.bairro)}, ${esc(x.cidade)}" loading="lazy" decoding="async">`:''}
+      <span class="tag">${esc(x.tipo)}</span>${x.tag?`<span class="tag tag2">${esc(x.tag)}</span>`:''}
+      <span class="price">${fmt(x.preco)}</span>
+    </button>
     <div class="cb">
-      <h3>${x.title}</h3>
-      <div class="loc">${ic('pin')}${x.bairro} · ${x.cid}</div>
-      <div class="specs">${sp.join('')}</div>
+      <h3>${esc(x.titulo)}</h3>
+      <div class="loc">${ic('pin')}${esc(x.bairro)}${x.bairro?' · ':''}${esc(x.cidade)}</div>
+      <div class="specs">${specs(x)}</div>
       <div class="cact">
-        <a class="c-see" href="${SITE+x.id}" target="_blank" rel="noopener">Ver detalhes</a>
-        <a class="c-wa" href="${waUrl(msg)}" target="_blank" rel="noopener"><svg class="i" style="width:16px;height:16px;fill:#fff;stroke:none"><use href="#wa"/></svg>Tenho interesse</a>
+        <button class="c-see" data-open="${esc(x.id)}">Ver detalhes</button>
+        <a class="c-wa" href="${waUrl(msgOf(x))}" target="_blank" rel="noopener"><svg class="i" style="width:16px;height:16px;fill:#fff;stroke:none"><use href="#wa"/></svg>Tenho interesse</a>
       </div>
     </div>
   </article>`;
 }
-function render(){document.getElementById('grid').innerHTML=P.filter(groups[cur]).map(card).join('');}
-document.getElementById('chips').innerHTML=Object.keys(groups).map(k=>`<button class="chip${k===cur?' on':''}" data-k="${k}">${k}</button>`).join('');
-document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.k;document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));render();});
-render();
-document.getElementById('st-total').textContent=P.length;
+function render(){
+  const list=P.filter(groups[cur]);
+  document.getElementById('grid').innerHTML=list.length?list.slice(0,shown).map(card).join(''):'<p class="empty">Nenhum imóvel nessa categoria no momento.</p>';
+  const mb=document.getElementById('more-btn');mb.hidden=list.length<=shown;
+  mb.textContent=`Ver mais imóveis (${list.length-shown})`;
+}
+function chips(){
+  const keys=Object.keys(groups).filter(k=>k==='Todos'||P.some(groups[k]));
+  document.getElementById('chips').innerHTML=keys.map(k=>`<button class="chip${k===cur?' on':''}" data-k="${k}">${k}</button>`).join('');
+}
+document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.k;shown=PAGE;document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));render();});
+document.getElementById('more-btn').addEventListener('click',()=>{shown+=PAGE;render();});
+
+/* modal */
+const dlg=document.getElementById('dlg');let gi=0,gx=null;
+function showImg(){const f=gx.fotos||[];const m=document.getElementById('dlg-img');
+  m.innerHTML=f.length?`<img src="${esc(f[gi])}" alt="">`:`<span class="wm" style="opacity:.15"><img src="${LOGO}" alt=""></span>`;
+  document.getElementById('dlg-cnt').textContent=f.length>1?`${gi+1} / ${f.length}`:'';
+  document.querySelectorAll('.dlg-nav').forEach(b=>b.hidden=f.length<2);}
+function openItem(id){gx=P.find(x=>String(x.id)===String(id));if(!gx)return;gi=0;showImg();
+  document.getElementById('dlg-body').innerHTML=`<span class="eyebrow">${esc(gx.tipo)} · Cód. ${esc(gx.id)}</span>
+   <h3>${esc(gx.titulo)}</h3><div class="dlg-price">${fmt(gx.preco)}</div>
+   <div class="loc">${ic('pin')}${esc(gx.bairro)}${gx.bairro?' · ':''}${esc(gx.cidade)}</div>
+   <div class="specs">${specs(gx)}</div>
+   ${gx.descricao?`<p class="desc">${esc(gx.descricao).replace(/\n/g,'<br>')}</p>`:''}
+   <div class="cact" style="margin-top:16px">
+     ${gx.link?`<a class="c-see" href="${esc(gx.link)}" target="_blank" rel="noopener">Ver no site</a>`:''}
+     <a class="c-wa" style="${gx.link?'':'grid-column:1/-1'}" href="${waUrl(msgOf(gx))}" target="_blank" rel="noopener"><svg class="i" style="width:16px;height:16px;fill:#fff;stroke:none"><use href="#wa"/></svg>Tenho interesse</a>
+   </div>`;
+  dlg.showModal();}
+document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){e.preventDefault();openItem(o.dataset.open);}});
+document.getElementById('dlg-x').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+document.getElementById('dlg-prev').onclick=()=>{const n=gx.fotos.length;gi=(gi-1+n)%n;showImg();};
+document.getElementById('dlg-next').onclick=()=>{const n=gx.fotos.length;gi=(gi+1)%n;showImg();};
+
+async function load(){
+  for(const u of ['/api/imoveis','/data/imoveis.json']){
+    try{const r=await fetch(u,{cache:'no-store'});if(r.ok){const d=await r.json();if(Array.isArray(d)){P=d;break;}}}catch(e){}
+  }
+  chips();render();
+  document.getElementById('st-total').textContent=P.length;
+  document.getElementById('st-cid').textContent=new Set(P.map(x=>x.cidade)).size;
+}
+load();
 
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href=waUrl(a.dataset.wa);a.target='_blank';a.rel='noopener';});
 
